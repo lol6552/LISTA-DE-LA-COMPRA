@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+.next/
+out/
+dist/
+
+# Archivos de entorno
+.env
+.env.local
+.env.production
+
+# Sistema
+.DS_Store
+Thumbs.db
